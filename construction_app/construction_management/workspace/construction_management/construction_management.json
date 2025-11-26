@@ -1,0 +1,281 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h3\\\" style=\\\"color: #2e4053; font-weight: 600;\\\">\u0625\u062f\u0627\u0631\u0629 \u0627\u0644\u0645\u0642\u0627\u0648\u0644\u0627\u062a</span>\",\"col\":12}},{\"id\":\"shortcuts_section\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h3\\\">\u0627\u0644\u0627\u062e\u062a\u0635\u0627\u0631\u0627\u062a</span>\",\"col\":12}},{\"id\":\"PulMu-xaoo\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Construction Contract\",\"col\":3}},{\"id\":\"_a6S1uVint\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u0645\u0642\u0627\u064a\u0633\u0629 \u0627\u0644\u0643\u0645\u064a\u0627\u062a\",\"col\":3}},{\"id\":\"aRm4dxwtUy\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Interim Certificate\",\"col\":3}},{\"id\":\"nbKO_21evx\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Variation Order\",\"col\":3}},{\"id\":\"9ghD3qBhsa\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Mobilization Advance\",\"col\":3}},{\"id\":\"mkOVP1llUf\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Measurement Book Entry\",\"col\":3}},{\"id\":\"GiT7-5asPT\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u062a\u062d\u062f\u064a\u062b \u062a\u0643\u0644\u0641\u0629 \u0627\u0644\u0645\u0642\u0627\u064a\u0633\u0629\",\"col\":3}},{\"id\":\"Fq1Wh8rM5A\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Project Cost Entry\",\"col\":3}},{\"id\":\"zR6ZI8A1I6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u0631\u0628\u0637 \u0641\u0627\u062a\u0648\u0631\u0629 \u0627\u0644\u0634\u0631\u0627\u0621 \u0628\u0627\u0644\u0645\u0642\u0627\u064a\u0633\u0629\",\"col\":3}},{\"id\":\"CcnSunCn2h\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"\u0625\u062f\u062e\u0627\u0644 \u062a\u0643\u0644\u0641\u0629 \u064a\u062f\u0648\u064a \u0644\u0644\u0645\u0642\u0627\u064a\u0633\u0629\",\"col\":3}},{\"id\":\"cards_header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h3\\\">\u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631</span>\",\"col\":12}},{\"id\":\"dashboard_header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h6\\\" style=\\\"color: #5d6d7e;\\\">\ud83d\udcc8 Reports &amp; Financial</span>\",\"col\":12}},{\"id\":\"4zTGL7JAHu\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Boq Summary Report\",\"col\":3}},{\"id\":\"XP9izBDd-_\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Contract Financial Summary\",\"col\":3}}]",
+ "creation": "2025-11-18 21:31:56.749091",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "retail",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Construction Management",
+ "links": [
+  {
+   "dependencies": "\ud83d\udccb Contracts & BOQ",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Construction Contract",
+   "link_count": 0,
+   "link_to": "Construction Contract",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83d\udccb Contracts & BOQ",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "BOQ",
+   "link_count": 0,
+   "link_to": "BOQ",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83d\udccb Contracts & BOQ",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Variation Order",
+   "link_count": 0,
+   "link_to": "Variation Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83d\udccb Contracts & BOQ",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Mobilization Advance",
+   "link_count": 0,
+   "link_to": "Mobilization Advance",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83d\udcca Transactions & Billing",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Measurement Book Entry",
+   "link_count": 0,
+   "link_to": "Measurement Book Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83d\udcca Transactions & Billing",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Invoice",
+   "link_count": 0,
+   "link_to": "Sales Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83c\udfe2 Projects & Customers",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Project",
+   "link_count": 0,
+   "link_to": "Project",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83c\udfe2 Projects & Customers",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Customer",
+   "link_count": 0,
+   "link_to": "Customer",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83c\udfe2 Projects & Customers",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Employee",
+   "link_count": 0,
+   "link_to": "Employee",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83d\udcca Reports & Analytics",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Project Dashboard",
+   "link_count": 0,
+   "link_to": "Project",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83d\udcca Reports & Analytics",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Contract Reports",
+   "link_count": 0,
+   "link_to": "Construction Contract",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83d\udcb0 Financial Overview",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payment Entry",
+   "link_count": 0,
+   "link_to": "Payment Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83d\udcb0 Financial Overview",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Journal Entry",
+   "link_count": 0,
+   "link_to": "Journal Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "dependencies": "\ud83d\udcb0 Financial Overview",
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Accounts",
+   "link_count": 0,
+   "link_to": "Account",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-11-22 01:00:24.781657",
+ "modified_by": "Administrator",
+ "module": "Construction Management",
+ "name": "Construction Management",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "\u062a\u062d\u062f\u064a\u062b \u062a\u0643\u0644\u0641\u0629 \u0627\u0644\u0645\u0642\u0627\u064a\u0633\u0629",
+   "link_to": "BOQ Cost Update",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Interim Certificate",
+   "link_to": "Interim Certificate",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Boq Summary Report",
+   "link_to": "BOQ Summary Report",
+   "report_ref_doctype": "BOQ",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Project Cost Entry",
+   "link_to": "Project Cost Entry",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "\u0631\u0628\u0637 \u0641\u0627\u062a\u0648\u0631\u0629 \u0627\u0644\u0634\u0631\u0627\u0621 \u0628\u0627\u0644\u0645\u0642\u0627\u064a\u0633\u0629",
+   "link_to": "Purchase Invoice BOQ Link",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Contract Financial Summary",
+   "link_to": "Contract Financial Summary",
+   "report_ref_doctype": "Construction Contract",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "\u0625\u062f\u062e\u0627\u0644 \u062a\u0643\u0644\u0641\u0629 \u064a\u062f\u0648\u064a \u0644\u0644\u0645\u0642\u0627\u064a\u0633\u0629",
+   "link_to": "BOQ Manual Cost Entry",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Construction Contract",
+   "link_to": "Construction Contract",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Variation Order",
+   "link_to": "Variation Order",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "\u0645\u0642\u0627\u064a\u0633\u0629 \u0627\u0644\u0643\u0645\u064a\u0627\u062a",
+   "link_to": "BOQ",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Mobilization Advance",
+   "link_to": "Mobilization Advance",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Measurement Book Entry",
+   "link_to": "Measurement Book Entry",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Construction Management"
+}

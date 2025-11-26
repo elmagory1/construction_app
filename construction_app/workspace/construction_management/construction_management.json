@@ -1,0 +1,129 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"intro\",\"type\":\"header\",\"data\":{\"text\":\"<span class='h4'>Construction Management</span>\",\"col\":12}},{\"id\":\"shortcuts\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Construction Management Shortcuts\",\"col\":12}},{\"id\":\"masters\",\"type\":\"header\",\"data\":{\"text\":\"<span class='h5'>Masters</span>\",\"col\":12}},{\"id\":\"contract_card\",\"type\":\"card\",\"data\":{\"card_name\":\"Contracts & BOQ\",\"col\":4}},{\"id\":\"transactions_card\",\"type\":\"card\",\"data\":{\"card_name\":\"Transactions\",\"col\":4}},{\"id\":\"reports_card\",\"type\":\"card\",\"data\":{\"card_name\":\"Reports & Analytics\",\"col\":4}}]",
+ "creation": "2025-11-18 21:14:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "construction",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Construction Management",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Construction Contract",
+   "link_count": 0,
+   "link_to": "Construction Contract",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "BOQ",
+   "link_count": 0,
+   "link_to": "BOQ",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Variation Order",
+   "link_count": 0,
+   "link_to": "Variation Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Mobilization Advance",
+   "link_count": 0,
+   "link_to": "Mobilization Advance",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Measurement Book Entry",
+   "link_count": 0,
+   "link_to": "Measurement Book Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-11-18 21:14:00.000000",
+ "modified_by": "Administrator",
+ "module": "Construction Management",
+ "name": "Construction Management",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Construction Contract",
+   "link_to": "Construction Contract",
+   "type": "DocType"
+  },
+  {
+   "color": "Green",
+   "doc_view": "List",
+   "label": "BOQ",
+   "link_to": "BOQ",
+   "type": "DocType"
+  },
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "label": "Measurement Book",
+   "link_to": "Measurement Book Entry",
+   "type": "DocType"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Variation Order",
+   "link_to": "Variation Order",
+   "type": "DocType"
+  },
+  {
+   "color": "Cyan",
+   "doc_view": "List",
+   "label": "Mobilization Advance",
+   "link_to": "Mobilization Advance",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Projects",
+   "link_to": "Project",
+   "type": "DocType"
+  },
+  {
+   "color": "Pink",
+   "doc_view": "List",
+   "label": "Customers",
+   "link_to": "Customer",
+   "type": "DocType"
+  }
+ ],
+ "title": "Construction Management"
+}

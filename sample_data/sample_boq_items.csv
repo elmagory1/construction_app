@@ -1,0 +1,11 @@
+sequence_no,item_code,description,uom,quantity,unit_rate,estimated_cost
+1,ITEM-001,Excavation for foundation,Cubic Meter,500,25,20
+2,ITEM-002,Plain concrete for foundation,Cubic Meter,200,150,120
+3,ITEM-003,Reinforced concrete Grade 30,Cubic Meter,350,300,250
+4,ITEM-004,Steel reinforcement,Ton,45,4500,4200
+5,ITEM-005,Brick masonry 20cm,Square Meter,800,50,40
+6,ITEM-006,Plastering internal walls,Square Meter,1200,15,12
+7,ITEM-007,Ceramic floor tiles,Square Meter,600,80,65
+8,ITEM-008,Painting internal walls,Square Meter,1200,25,20
+9,ITEM-009,Electrical installation,Unit,1,45000,40000
+10,ITEM-010,Plumbing installation,Unit,1,35000,30000

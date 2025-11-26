@@ -1,0 +1,112 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-18 20:50:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "boq_item",
+  "boq_item_code",
+  "description",
+  "uom",
+  "column_break_1",
+  "previous_qty",
+  "measured_qty",
+  "cumulative_qty",
+  "remaining_qty",
+  "section_break_details",
+  "measurement_details",
+  "photo_evidence"
+ ],
+ "fields": [
+  {
+   "fieldname": "boq_item",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "BOQ Item Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "boq_item_code",
+   "fieldtype": "Data",
+   "label": "Item Code",
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "in_list_view": 1,
+   "label": "Description",
+   "read_only": 1
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "label": "UOM",
+   "options": "UOM",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "previous_qty",
+   "fieldtype": "Float",
+   "label": "Previous Qty",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "measured_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Measured Qty",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cumulative_qty",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Cumulative Qty",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remaining_qty",
+   "fieldtype": "Float",
+   "label": "Remaining Qty",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_details",
+   "fieldtype": "Section Break",
+   "label": "Measurement Details"
+  },
+  {
+   "fieldname": "measurement_details",
+   "fieldtype": "Text",
+   "label": "Measurement Details"
+  },
+  {
+   "fieldname": "photo_evidence",
+   "fieldtype": "Attach Image",
+   "label": "Photo Evidence"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-18 20:50:00.000000",
+ "modified_by": "Administrator",
+ "module": "Construction Management",
+ "name": "MB Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

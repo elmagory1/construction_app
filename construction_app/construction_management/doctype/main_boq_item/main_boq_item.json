@@ -1,0 +1,131 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2025-11-20 13:22:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item_code",
+  "item_name",
+  "order_index",
+  "column_break_1",
+  "total_qty",
+  "total_value",
+  "section_break_sub_items",
+  "sub_items",
+  "section_break_summary",
+  "executed_qty",
+  "executed_value",
+  "remaining_qty",
+  "remaining_value",
+  "completion_percentage"
+ ],
+ "fields": [
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Item Code",
+   "reqd": 1
+  },
+  {
+   "fieldname": "item_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Item Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "order_index",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Order Index",
+   "reqd": 1,
+   "default": "0"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "total_qty",
+   "fieldtype": "Float",
+   "label": "Total Quantity",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "total_value",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Total Value",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_sub_items",
+   "fieldtype": "Section Break",
+   "label": "Sub Items"
+  },
+  {
+   "fieldname": "sub_items",
+   "fieldtype": "Table",
+   "label": "Sub Items",
+   "options": "Sub BOQ Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_summary",
+   "fieldtype": "Section Break",
+   "label": "Execution Summary",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "executed_qty",
+   "fieldtype": "Float",
+   "label": "Executed Quantity",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "executed_value",
+   "fieldtype": "Currency",
+   "label": "Executed Value",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remaining_qty",
+   "fieldtype": "Float",
+   "label": "Remaining Quantity",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remaining_value",
+   "fieldtype": "Currency",
+   "label": "Remaining Value",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "completion_percentage",
+   "fieldtype": "Percent",
+   "label": "Completion %",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-20 13:22:00.000000",
+ "modified_by": "Administrator",
+ "module": "Construction Management",
+ "name": "Main BOQ Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "order_index",
+ "sort_order": "ASC",
+ "states": []
+}

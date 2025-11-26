@@ -1,0 +1,219 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{sequence_no} - {item_code}",
+ "creation": "2025-11-18 20:48:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sequence_no",
+  "item_code",
+  "item_group",
+  "description",
+  "uom",
+  "column_break_1",
+  "quantity",
+  "unit_rate",
+  "total_value",
+  "section_break_cost",
+  "estimated_cost",
+  "total_estimated_cost",
+  "column_break_cost",
+  "actual_cost",
+  "total_actual_cost",
+  "section_break_profit",
+  "estimated_profit",
+  "actual_profit",
+  "column_break_profit",
+  "profit_percentage",
+  "cost_variance",
+  "section_break_accounting",
+  "gl_account",
+  "related_item",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "sequence_no",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Seq No",
+   "reqd": 1
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Service Item",
+   "options": "Item",
+   "reqd": 1
+  },
+  {
+   "fieldname": "item_group",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item Group",
+   "options": "Item Group",
+   "fetch_from": "item_code.item_group",
+   "read_only": 1
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "in_list_view": 1,
+   "label": "Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "UOM",
+   "options": "UOM",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "quantity",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "Contract Quantity",
+   "precision": "2",
+   "reqd": 1
+  },
+  {
+   "fieldname": "unit_rate",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Unit Rate",
+   "options": "currency",
+   "reqd": 1
+  },
+  {
+   "fieldname": "total_value",
+   "fieldtype": "Currency",
+   "label": "Total Value",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_cost",
+   "fieldtype": "Section Break",
+   "label": "Cost & Accounting"
+  },
+  {
+   "fieldname": "estimated_cost",
+   "fieldtype": "Currency",
+   "label": "Estimated Cost",
+   "options": "currency",
+   "description": "التكلفة التقديرية للوحدة"
+  },
+  {
+   "fieldname": "total_estimated_cost",
+   "fieldtype": "Currency",
+   "label": "Total Estimated Cost",
+   "options": "currency",
+   "read_only": 1,
+   "description": "إجمالي التكلفة التقديرية = الكمية × التكلفة التقديرية"
+  },
+  {
+   "fieldname": "column_break_cost",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "actual_cost",
+   "fieldtype": "Currency",
+   "label": "Actual Cost",
+   "options": "currency",
+   "read_only": 1,
+   "description": "التكلفة الفعلية من فواتير الشراء"
+  },
+  {
+   "fieldname": "total_actual_cost",
+   "fieldtype": "Currency",
+   "label": "Total Actual Cost",
+   "options": "currency",
+   "read_only": 1,
+   "description": "إجمالي التكلفة الفعلية من الفواتير"
+  },
+  {
+   "fieldname": "section_break_profit",
+   "fieldtype": "Section Break",
+   "label": "Profitability"
+  },
+  {
+   "fieldname": "estimated_profit",
+   "fieldtype": "Currency",
+   "label": "Estimated Profit",
+   "options": "currency",
+   "read_only": 1,
+   "description": "الربح التقديري = القيمة الإجمالية - التكلفة التقديرية"
+  },
+  {
+   "fieldname": "actual_profit",
+   "fieldtype": "Currency",
+   "label": "Actual Profit",
+   "options": "currency",
+   "read_only": 1,
+   "description": "الربح الفعلي = القيمة الإجمالية - التكلفة الفعلية"
+  },
+  {
+   "fieldname": "column_break_profit",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "profit_percentage",
+   "fieldtype": "Percent",
+   "label": "Profit %",
+   "read_only": 1,
+   "description": "نسبة الربح = (الربح / القيمة الإجمالية) × 100"
+  },
+  {
+   "fieldname": "cost_variance",
+   "fieldtype": "Currency",
+   "label": "Cost Variance",
+   "options": "currency",
+   "read_only": 1,
+   "description": "الفرق = التكلفة الفعلية - التكلفة التقديرية"
+  },
+  {
+   "fieldname": "section_break_accounting",
+   "fieldtype": "Section Break",
+   "label": "Accounting"
+  },
+  {
+   "fieldname": "gl_account",
+   "fieldtype": "Link",
+   "label": "GL Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "related_item",
+   "fieldtype": "Link",
+   "label": "Related Stock Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2025-11-18 20:48:00.000000",
+ "modified_by": "Administrator",
+ "module": "Construction Management",
+ "name": "BOQ Item",
+ "owner": "Administrator",
+ "permissions": [],
+ "search_fields": "item_code,description",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

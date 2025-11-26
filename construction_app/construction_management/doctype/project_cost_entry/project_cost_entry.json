@@ -1,0 +1,241 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "naming_series:",
+ "creation": "2025-01-20 12:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "document_description",
+  "project",
+  "contract",
+  "posting_date",
+  "cost_type",
+  "column_break_5",
+  "cost_category",
+  "description",
+  "amount",
+  "currency",
+  "section_break_10",
+  "journal_entry",
+  "payment_entry",
+  "reference_doctype",
+  "reference_name",
+  "section_break_15",
+  "remarks",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "label": "Series",
+   "options": "PCE-.YYYY.-",
+   "reqd": 1
+  },
+  {
+   "fieldname": "document_description",
+   "fieldtype": "HTML",
+   "label": "وصف المستند",
+   "options": "<div style=\"background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%); padding: 20px; border-radius: 10px; color: #333; margin-bottom: 15px;\">\n    <h3 style=\"margin: 0 0 10px 0; color: #333;\">💸 قيد مصاريف المشروع</h3>\n    <p style=\"margin: 0; line-height: 1.6;\">يستخدم لتسجيل جميع المصاريف المرتبطة بالمشروع مثل تكاليف العطاءات، أتعاب الاستشاريين، والعمولات.</p>\n    <hr style=\"border: none; border-top: 1px solid rgba(0,0,0,0.1); margin: 10px 0;\">\n    <p style=\"margin: 0; font-size: 0.9em; opacity: 0.8;\">💡 <strong>نصيحة:</strong> صنّف المصاريف حسب النوع لسهولة التتبع</p>\n</div>",
+   "collapsible": 1,
+   "collapsible_depends_on": "eval:doc.__islocal != 1"
+  },
+  {
+   "fieldname": "project",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Project",
+   "options": "Project",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "project.construction_contract",
+   "fieldname": "contract",
+   "fieldtype": "Link",
+   "label": "Contract",
+   "options": "Construction Contract",
+   "read_only": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Posting Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cost_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Cost Type",
+   "options": "\nDirect Cost\nIndirect Cost\nAdministrative Cost\nTender Cost\nCommission\nOther",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cost_category",
+   "fieldtype": "Data",
+   "label": "Cost Category",
+   "description": "e.g., Tender Documents, Consultant Fees, Commission"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "options": "currency",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "project.currency",
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_10",
+   "fieldtype": "Section Break",
+   "label": "Accounting References"
+  },
+  {
+   "fieldname": "journal_entry",
+   "fieldtype": "Link",
+   "label": "Journal Entry",
+   "options": "Journal Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payment_entry",
+   "fieldtype": "Link",
+   "label": "Payment Entry",
+   "options": "Payment Entry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "label": "Reference DocType",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "reference_name",
+   "fieldtype": "Dynamic Link",
+   "label": "Reference Name",
+   "options": "reference_doctype"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_15",
+   "fieldtype": "Section Break",
+   "label": "Additional Information"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Text",
+   "label": "Remarks"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Project Cost Entry",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [
+  {
+   "group": "Related",
+   "link_doctype": "Project",
+   "link_fieldname": "name",
+   "table_fieldname": "project"
+  },
+  {
+   "group": "Related",
+   "link_doctype": "Construction Contract",
+   "link_fieldname": "name",
+   "table_fieldname": "contract"
+  },
+  {
+   "group": "Accounting",
+   "link_doctype": "Journal Entry",
+   "link_fieldname": "name",
+   "table_fieldname": "journal_entry"
+  },
+  {
+   "group": "Accounting",
+   "link_doctype": "Payment Entry",
+   "link_fieldname": "name",
+   "table_fieldname": "payment_entry"
+  }
+ ],
+ "modified": "2025-11-20 16:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Construction Management",
+ "name": "Project Cost Entry",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Project Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Contracts Manager",
+   "share": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1,
+ "description": "قيد مصاريف المشروع - يستخدم لتسجيل جميع المصاريف المرتبطة بالمشروع مثل تكاليف العطاءات، أتعاب الاستشاريين، والعمولات.",
+ "show_preview_popup": 1
+}
